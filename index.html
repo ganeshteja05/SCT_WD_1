@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillCraft Technology — Build Real Skills. Ship Real Code.</title>
+<meta name="description" content="SkillCraft Technology runs hands-on tech internship tracks in Web Development, App Development, UI/UX, Data Science, Android and Cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== FIXED NAVIGATION ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo" data-text="SkillCraft">
+      <span class="logo-bracket">&lt;</span>Skill<span class="logo-accent">Craft</span><span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#tracks" class="nav-link" data-section="tracks">Tracks</a></li>
+      <li><a href="#process" class="nav-link" data-section="process">Process</a></li>
+      <li><a href="#showcase" class="nav-link" data-section="showcase">Showcase</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-cta">Apply Now</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="home">
+  <div class="circuit-bg" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <path class="trace" d="M0,120 L220,120 L260,160 L520,160 L560,120 L900,120 L940,160 L1200,160" />
+      <path class="trace trace-2" d="M0,640 L180,640 L220,600 L460,600 L500,640 L820,640 L860,600 L1200,600" />
+      <path class="trace trace-3" d="M100,0 L100,220 L160,280 L160,500" />
+      <path class="trace trace-4" d="M1100,800 L1100,560 L1040,500 L1040,260" />
+      <circle class="node" cx="260" cy="160" r="5"/>
+      <circle class="node" cx="560" cy="120" r="5"/>
+      <circle class="node" cx="940" cy="160" r="5"/>
+      <circle class="node" cx="220" cy="600" r="5"/>
+      <circle class="node" cx="500" cy="640" r="5"/>
+      <circle class="node" cx="860" cy="600" r="5"/>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <p class="eyebrow">// SKILLCRAFT TECHNOLOGY · INTERNSHIP PROGRAM</p>
+    <h1 class="hero-title">Build real skills.<br>Ship <span class="text-cyan">real code.</span></h1>
+    <p class="hero-sub">Six hands-on tracks, real-world tasks, and a portfolio of public repositories
+      that prove what you can do — not just what you've read about.</p>
+    <div class="hero-actions">
+      <a href="#tracks" class="btn btn-primary">Explore Tracks</a>
+      <a href="#process" class="btn btn-ghost">See How It Works</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">12,000+</span><span class="stat-label">Interns Trained</span></div>
+      <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Countries</span></div>
+      <div class="stat"><span class="stat-num">6</span><span class="stat-label">Tech Tracks</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="section-inner about-grid">
+    <div>
+      <p class="eyebrow">// ABOUT US</p>
+      <h2 class="section-title">Internships built like<br>a real engineering team.</h2>
+      <p class="section-text">SkillCraft Technology was founded on one belief: you learn to build software
+        by building software. Every track replaces lecture-style theory with shipped tasks, code reviews,
+        and a public commit history you can point to in any interview.</p>
+      <p class="section-text">No diplomas, no gatekeeping — just a structured path from your first
+        <code>git init</code> to a portfolio that speaks for itself.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-card-row"><span>FOUNDED</span><span>2019</span></div>
+      <div class="about-card-row"><span>FORMAT</span><span>Remote · Self-paced</span></div>
+      <div class="about-card-row"><span>OUTPUT</span><span>Public GitHub repos</span></div>
+      <div class="about-card-row"><span>NAMING</span><span class="mono-tag">SCT_&lt;TRACK&gt;_&lt;TASK&gt;</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRACKS ===== -->
+<section class="section section-alt" id="tracks">
+  <div class="section-inner">
+    <p class="eyebrow">// CHOOSE YOUR TRACK</p>
+    <h2 class="section-title">Six tracks. One naming convention.</h2>
+    <p class="section-text section-text-narrow">Every task you ship gets committed to a public repo named after
+      your track code — so your GitHub profile becomes a running log of what you've actually built.</p>
+
+    <div class="track-grid">
+      <article class="track-card">
+        <span class="track-code">WD</span>
+        <h3>Web Development</h3>
+        <p>Responsive layouts, interactive UI, and deployment from scratch.</p>
+      </article>
+      <article class="track-card">
+        <span class="track-code">AND</span>
+        <h3>Android Development</h3>
+        <p>Native mobile apps with Kotlin, Jetpack, and real device testing.</p>
+      </article>
+      <article class="track-card">
+        <span class="track-code">UI</span>
+        <h3>UI / UX Design</h3>
+        <p>Wireframes to high-fidelity prototypes, grounded in usability.</p>
+      </article>
+      <article class="track-card">
+        <span class="track-code">DS</span>
+        <h3>Data Science</h3>
+        <p>Cleaning, modeling, and visualizing real-world datasets.</p>
+      </article>
+      <article class="track-card">
+        <span class="track-code">AD</span>
+        <h3>App Development</h3>
+        <p>Cross-platform apps from prototype through to release build.</p>
+      </article>
+      <article class="track-card">
+        <span class="track-code">CS</span>
+        <h3>Cybersecurity</h3>
+        <p>Threat modeling, secure coding, and applied penetration testing.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="section" id="process">
+  <div class="section-inner">
+    <p class="eyebrow">// HOW IT WORKS</p>
+    <h2 class="section-title">A four-step pipeline,<br>not a syllabus.</h2>
+
+    <div class="process-grid">
+      <div class="process-step">
+        <span class="step-num">01</span>
+        <h3>Apply</h3>
+        <p>Pick a track and get your first task brief — no waiting on cohort start dates.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-num">02</span>
+        <h3>Build</h3>
+        <p>Ship the task as working code, not a slide deck. Commit early, commit often.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-num">03</span>
+        <h3>Publish</h3>
+        <p>Push to a public repo named <code>SCT_&lt;Track&gt;_&lt;Task&gt;</code> and deploy it live.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-num">04</span>
+        <h3>Showcase</h3>
+        <p>Add it to your portfolio. Recruiters see the commits, not just a certificate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SHOWCASE ===== -->
+<section class="section section-alt" id="showcase">
+  <div class="section-inner">
+    <p class="eyebrow">// FROM THE COMMIT LOG</p>
+    <h2 class="section-title">What a finished task looks like.</h2>
+
+    <div class="repo-grid">
+      <a class="repo-card" href="#contact">
+        <div class="repo-card-top"><span class="repo-dot"></span><span class="repo-name">SCT_WD_1</span></div>
+        <p>Responsive Landing Page — semantic HTML, flexbox/grid layout.</p>
+        <span class="repo-meta">main · public</span>
+      </a>
+      <a class="repo-card" href="#contact">
+        <div class="repo-card-top"><span class="repo-dot"></span><span class="repo-name">SCT_WD_2</span></div>
+        <p>Stopwatch Web App — vanilla JS timer logic and DOM control.</p>
+        <span class="repo-meta">main · public</span>
+      </a>
+      <a class="repo-card current" href="#contact">
+        <div class="repo-card-top"><span class="repo-dot"></span><span class="repo-name">SCT_WD_4</span></div>
+        <p>Interactive fixed navigation menu — scroll + hover state changes.</p>
+        <span class="repo-meta">main · public · this task</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <div class="section-inner contact-grid">
+    <div>
+      <p class="eyebrow">// GET IN TOUCH</p>
+      <h2 class="section-title">Have a question<br>before you apply?</h2>
+      <p class="section-text">Reach out and a track lead will follow up — usually within one business day.</p>
+      <div class="contact-detail"><span>EMAIL</span>hello@skillcraft.tech</div>
+      <div class="contact-detail"><span>LOCATION</span>Remote-first · Global</div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="What track are you interested in?" required></textarea>
+
+      <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+      <p class="form-note" id="formNote" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo logo-small">
+      <span class="logo-bracket">&lt;</span>Skill<span class="logo-accent">Craft</span><span class="logo-bracket">/&gt;</span>
+    </a>
+    <p>&copy; <span id="year"></span> SkillCraft Technology. Built as part of the SCT internship program.</p>
+    <div class="footer-links">
+      <a href="#tracks">Tracks</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
