@@ -1,6 +1,6 @@
-# SCT_WD_4 — Interactive Navigation Menu | SkillCraft Technology
+# SCT_WD_1 — Interactive Navigation Menu | SkillCraft Technology
 
-A responsive landing page for a fictional company, **SkillCraft Technology**, built for the SkillCraft Web Development internship (Task 4).
+A responsive landing page for a fictional company, **SkillCraft Technology**, built for the SkillCraft Web Development internship (Task 1).
 
 🔗 **Live demo:** _add your deployed link here after Step 4 below_
 
@@ -30,7 +30,7 @@ A responsive landing page for a fictional company, **SkillCraft Technology**, bu
 ## Project structure
 
 ```
-SCT_WD_4/
+SCT_WD_1/
 ├── index.html      # Page structure and content
 ├── styles.css      # All styling, including the nav's scroll/hover states
 ├── script.js       # Scroll detection, mobile menu, active-link tracking
@@ -44,7 +44,7 @@ No build tools or dependencies are required.
 1. Clone the repo: `git clone https://github.com/<your-username>/SCT_WD_4.git`
 2. Open `index.html` directly in a browser, **or** serve it locally:
    ```
-   cd SCT_WD_4
+   cd SCT_WD_1
    python3 -m http.server 8000
    ```
    Then visit `http://localhost:8000`.
